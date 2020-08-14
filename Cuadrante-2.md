@@ -1,4 +1,4 @@
-## Historias de usuario 
+## HISTORIAS DE USUARIO
 
 ![](https://i.ibb.co/zRmTYpm/PRIMER-CUADRO.jpg)
 ![](https://i.ibb.co/thjQybG/SEGUNDO-CUADRO.jpg)
