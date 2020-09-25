@@ -39,13 +39,11 @@
 ## HISTORIAS DE USUARIO
 
 ![](https://i.ibb.co/zRmTYpm/PRIMER-CUADRO.jpg)
-![](https://i.ibb.co/thjQybG/SEGUNDO-CUADRO.jpg)
-![](https://i.ibb.co/wQwGRYp/CUADRO-TRES.jpg)
-![](https://i.ibb.co/3psng5c/CUADRO-CUATRO.jpg)
+
 
 ## MAPA DE HISTORIAS DE USUARIO 
 
-![](https://i.ibb.co/VY25wk6/mapa-primera-parte.jpg)  ![](https://i.ibb.co/9Vcpj3j/mapa-segunda-parte.jpg)
+![](https://i.ibb.co/VY25wk6/mapa-primera-parte.jpg)  
 
 ## PROTOTIPO BAJA FIDELIDAD 
 
@@ -72,9 +70,7 @@
 ## FLUJO DE TAREAS 
 
 ![](https://i.ibb.co/T4Mv7nH/flujot1.jpg)
-![](https://i.ibb.co/Kz8XpmK/flujot2.jpg)
-![](https://i.ibb.co/1vJdZhG/flujot3.jpg)
-![](https://i.ibb.co/KxLZnB9/finn.jpg)
+
 
 
 
