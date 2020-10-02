@@ -27,9 +27,9 @@
 
 # 5 Tablero de visión del producto 
 
-![](https://i.ibb.co/7n7Sv8G/vision.jpg)
+![](https://i.ibb.co/K7g94KK/parte-1-h.jpg)
 
-![](https://i.ibb.co/SwsCcpx/vision-p2.jpg)
+![](https://i.ibb.co/64pzsB8/parte-2h.jpg)
 
 # Validaciones 
 
@@ -39,6 +39,10 @@
 ## HISTORIAS DE USUARIO
 
 ![](https://i.ibb.co/zRmTYpm/PRIMER-CUADRO.jpg)
+
+![](https://i.ibb.co/p3r94BP/actividad.jpg)
+
+![](https://i.ibb.co/dDXzTpB/c.jpg)
 
 
 ## MAPA DE HISTORIAS DE USUARIO 
