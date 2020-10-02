@@ -34,6 +34,8 @@
 # Validaciones 
 
 ![](https://i.ibb.co/T24yq6M/validaciones.jpg)
+## PITCH 
+![](https://i.ibb.co/2kh8fFq/p.jpg)
 
 
 ## HISTORIAS DE USUARIO
