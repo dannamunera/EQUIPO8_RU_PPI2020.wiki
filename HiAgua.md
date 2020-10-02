@@ -47,7 +47,11 @@
 
 ## MAPA DE HISTORIAS DE USUARIO 
 
-![](https://i.ibb.co/VY25wk6/mapa-primera-parte.jpg)  
+![](https://i.ibb.co/MczRwzY/mapa-us.jpg)  
+
+![](https://i.ibb.co/ftj2ZBs/mapa-act.jpg)
+
+![](https://i.ibb.co/RPHf5KQ/mapa-cons.jpg)
 
 ## PROTOTIPO BAJA FIDELIDAD 
 
@@ -73,7 +77,15 @@
 
 ## FLUJO DE TAREAS 
 
-![](https://i.ibb.co/T4Mv7nH/flujot1.jpg)
+![](https://i.ibb.co/XVkpcV7/uss.jpg)
+
+
+![](https://i.ibb.co/vqBP6dd/act-f.jpg)
+
+
+![](https://i.ibb.co/nQwkZRJ/rev-con.jpg)
+
+
 
 
 
