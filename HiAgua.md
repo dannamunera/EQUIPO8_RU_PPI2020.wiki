@@ -27,9 +27,7 @@
 
 # 5 Tablero de visión del producto 
 
-![](https://i.ibb.co/K7g94KK/parte-1-h.jpg)
-
-![](https://i.ibb.co/64pzsB8/parte-2h.jpg)
+![](https://i.ibb.co/ryGqGZD/Captura-de-pantalla-2020-11-24-053950.jpg)
 
 # Validaciones 
 
@@ -88,6 +86,9 @@
 ![](https://i.ibb.co/nQwkZRJ/rev-con.jpg)
 
 
+## FORMATO SERVICIOS DE BACKEND 
+
+![](https://i.ibb.co/1rFrG7V/formatod.jpg)
 
 
 
