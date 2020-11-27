@@ -91,7 +91,13 @@
 ![](https://i.ibb.co/1rFrG7V/formatod.jpg)
 
 
+## Diseño modelo lógico de datos 
 
+![](https://i.ibb.co/98Wv9M7/DISE-O-MODELO-LOGICO-DE-DATOS.jpg)
+
+## Modelo entidad relación 
+
+![](https://i.ibb.co/gSn6YxH/entidad-relacion.jpg)
 
 
 
